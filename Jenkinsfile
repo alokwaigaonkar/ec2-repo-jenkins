@@ -32,3 +32,5 @@ pipeline {
                 sh 'terraorm destroy -auto-approve'
     }
 }
+    }
+}
