@@ -3,8 +3,8 @@ pipeline {
 
     environment {
         PATH = "/usr/local/bin:${env.PATH}"
-        AWS_ACCESS_KEY_ID     = credentials('aws-secret-key')
-        AWS_SECRET_ACCESS_KEY = credentials('aws-secret-access-key')
+        AWS_ACCESS_KEY_ID     = credentials('aws_secret_key')
+        AWS_SECRET_ACCESS_KEY = credentials('aws_secret_access_key')
         AWS_DEFAULT_REGION    = 'ap-south-1'
     }
 
