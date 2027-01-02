@@ -10,22 +10,25 @@ pipeline {
 
     stages {
 
-        stage('Terraform Init') {
-            steps {
-                sh 'terraform init'
-            }
-        }
+        // stage('Terraform Init') {
+        //     steps {
+        //         sh 'terraform init'
+        //     }
+        // }
 
-        stage('Terraform Plan') {
-            steps {
-                sh 'terraform plan'
-            }
-        }
+        // stage('Terraform Plan') {
+        //     steps {
+        //         sh 'terraform plan'
+        //     }
+        // }
 
-        stage('Terraform Apply') {
-            steps {
-                sh 'terraform apply -auto-approve'
-            }
-        }
+        // stage('Terraform Apply') {
+        //     steps {
+        //         sh 'terraform apply -auto-approve'
+        //     }
+        // }
+        stage('Terraform destroy'){
+            steps{
+                sh 'terraorm destroy -auto-approve'
     }
 }
