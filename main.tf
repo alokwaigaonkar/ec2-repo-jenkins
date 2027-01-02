@@ -42,7 +42,7 @@ resource "aws_security_group" "main" {
     from_port = 22
     to_port = 22
     protocol = "tcp"
-    cidr_blocks = ["18.206.107.24/29"]
+    cidr_blocks = ["0.0.0.0/0"]
   }
   egress {
     from_port = 0
