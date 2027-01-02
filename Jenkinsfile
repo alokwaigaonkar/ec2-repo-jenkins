@@ -29,7 +29,7 @@ pipeline {
         // }
         stage('Terraform destroy'){
             steps{
-                sh 'terraorm destroy -auto-approve'
+                sh 'terraform destroy -auto-approve'
     }
 }
     }
